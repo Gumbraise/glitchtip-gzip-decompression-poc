@@ -31,7 +31,7 @@ function getString(args: Args, key: string): string | undefined {
 
 function usage(): void {
     console.log(`Usage:
-  ts-node gtsec-004.ts [--chunk-limit-bytes 33554432] [--extra-bytes 1024]
+  ts-node glitchtip-gzip-decompression-poc.ts [--chunk-limit-bytes 33554432] [--extra-bytes 1024]
 `);
 }
 
