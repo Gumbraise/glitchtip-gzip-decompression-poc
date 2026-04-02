@@ -1,4 +1,4 @@
-# GTSEC-004 PoC (TypeScript)
+# GlitchTip gzip decompression PoC
 
 This PoC demonstrates that compressed input can decompress above the chunk limit, showing the risk of decompressing before strict size enforcement.
 
@@ -8,11 +8,15 @@ This PoC demonstrates that compressed input can decompress above the chunk limit
 npm install
 ```
 
-## Usage
+## Steps to reproduce
 
 ```sh
-npx ts-node .\gtsec-004.ts --chunk-limit-bytes 33554432 --extra-bytes 1024
+npx ts-node .\glitchtip-gzip-decompression-poc.ts --chunk-limit-bytes 33554432 --extra-bytes 1024
 ```
+
+1. Run the PoC with a chosen chunk limit.
+2. The script builds a payload that expands just above that limit.
+3. It prints compressed and decompressed sizes.
 
 ## Expected vulnerable behavior
 
