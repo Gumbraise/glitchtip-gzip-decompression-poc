@@ -1,0 +1,19 @@
+{
+  "name": "gtsec-004-gzip-decompression-poc",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PoC for decompression before chunk-size enforcement",
+  "main": "gtsec-004.ts",
+  "scripts": {
+    "start": "ts-node gtsec-004.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
